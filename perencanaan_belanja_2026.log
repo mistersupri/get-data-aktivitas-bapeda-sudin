@@ -1,0 +1,289 @@
+[2026-03-02T03:49:21.320Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:49:21.898Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:49:23.463Z] [ERROR] Terjadi error: page.fill: value: expected string, got undefined
+[2026-03-02T03:49:23.817Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:49:32.251Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:49:32.750Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:49:34.800Z] [ERROR] Terjadi error: page.fill: value: expected string, got undefined
+[2026-03-02T03:49:35.208Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:49:59.203Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:49:59.907Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:50:01.480Z] [ERROR] Terjadi error: page.fill: value: expected string, got undefined
+[2026-03-02T03:50:02.064Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:50:30.793Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:50:31.314Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:51:01.331Z] [ERROR] Terjadi error: page.goto: Timeout 30000ms exceeded.
+Call log:
+[2m  - navigating to "https://akun.jakarta.go.id/login", waiting until "networkidle"[22m
+
+[2026-03-02T03:51:01.710Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:51:04.389Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:51:05.018Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:51:08.832Z] [SUCCESS] Login berhasil
+[2026-03-02T03:51:08.837Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T03:51:11.666Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T03:51:11.672Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T03:51:12.323Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T03:51:12.669Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T03:51:13.061Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T03:51:13.441Z] [INFO] Page 4: 8 data berhasil diambil
+[2026-03-02T03:51:13.445Z] [SUCCESS] Total belanja terkumpul: 38
+[2026-03-02T03:51:13.446Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T03:51:13.659Z] [INFO] Belanja 703492 - Page 1: 1 rincian
+[2026-03-02T03:51:13.908Z] [INFO] Belanja 703668 - Page 1: 1 rincian
+[2026-03-02T03:51:14.136Z] [INFO] Belanja 715300 - Page 1: 3 rincian
+[2026-03-02T03:51:14.357Z] [INFO] Belanja 715305 - Page 1: 1 rincian
+[2026-03-02T03:51:14.612Z] [INFO] Belanja 715318 - Page 1: 1 rincian
+[2026-03-02T03:51:14.850Z] [INFO] Belanja 717953 - Page 1: 1 rincian
+[2026-03-02T03:51:15.081Z] [INFO] Belanja 715325 - Page 1: 1 rincian
+[2026-03-02T03:51:15.300Z] [INFO] Belanja 703676 - Page 1: 2 rincian
+[2026-03-02T03:51:15.523Z] [INFO] Belanja 703686 - Page 1: 1 rincian
+[2026-03-02T03:51:15.948Z] [INFO] Belanja 715653 - Page 1: 1 rincian
+[2026-03-02T03:51:16.168Z] [INFO] Belanja 706881 - Page 1: 2 rincian
+[2026-03-02T03:51:16.386Z] [INFO] Belanja 703766 - Page 1: 2 rincian
+[2026-03-02T03:51:16.619Z] [INFO] Belanja 703769 - Page 1: 1 rincian
+[2026-03-02T03:51:16.863Z] [INFO] Belanja 703696 - Page 1: 3 rincian
+[2026-03-02T03:51:17.115Z] [INFO] Belanja 703725 - Page 1: 2 rincian
+[2026-03-02T03:51:17.321Z] [INFO] Belanja 715237 - Page 1: 2 rincian
+[2026-03-02T03:51:17.549Z] [INFO] Belanja 703738 - Page 1: 2 rincian
+[2026-03-02T03:51:17.807Z] [INFO] Belanja 703702 - Page 1: 3 rincian
+[2026-03-02T03:51:18.147Z] [INFO] Belanja 703729 - Page 1: 2 rincian
+[2026-03-02T03:51:18.470Z] [INFO] Belanja 715292 - Page 1: 2 rincian
+[2026-03-02T03:51:18.758Z] [INFO] Belanja 703756 - Page 1: 3 rincian
+[2026-03-02T03:51:19.105Z] [INFO] Belanja 703706 - Page 1: 2 rincian
+[2026-03-02T03:51:19.404Z] [INFO] Belanja 717867 - Page 1: 3 rincian
+[2026-03-02T03:51:19.733Z] [INFO] Belanja 722046 - Page 1: 1 rincian
+[2026-03-02T03:51:20.097Z] [INFO] Belanja 703703 - Page 1: 4 rincian
+[2026-03-02T03:51:20.349Z] [INFO] Belanja 703731 - Page 1: 2 rincian
+[2026-03-02T03:51:20.624Z] [INFO] Belanja 715340 - Page 1: 2 rincian
+[2026-03-02T03:51:20.841Z] [INFO] Belanja 703743 - Page 1: 1 rincian
+[2026-03-02T03:51:21.120Z] [INFO] Belanja 703711 - Page 1: 4 rincian
+[2026-03-02T03:51:21.353Z] [INFO] Belanja 703733 - Page 1: 2 rincian
+[2026-03-02T03:51:21.607Z] [INFO] Belanja 715245 - Page 1: 2 rincian
+[2026-03-02T03:51:22.114Z] [INFO] Belanja 703746 - Page 1: 2 rincian
+[2026-03-02T03:51:22.367Z] [INFO] Belanja 703713 - Page 1: 2 rincian
+[2026-03-02T03:51:22.623Z] [INFO] Belanja 716440 - Page 1: 1 rincian
+[2026-03-02T03:51:22.937Z] [INFO] Belanja 717842 - Page 1: 1 rincian
+[2026-03-02T03:51:23.292Z] [INFO] Belanja 703748 - Page 1: 1 rincian
+[2026-03-02T03:51:23.622Z] [INFO] Belanja 703716 - Page 1: 2 rincian
+[2026-03-02T03:51:24.101Z] [INFO] Belanja 703751 - Page 1: 2 rincian
+[2026-03-02T03:51:24.244Z] [SUCCESS] Total rincian terkumpul: 71
+[2026-03-02T03:51:24.250Z] [INFO] 📝 Menyimpan ke CSV
+[2026-03-02T03:51:24.255Z] [SUCCESS] CSV berhasil dibuat: perencanaan_belanja_2026.csv
+[2026-03-02T03:51:24.455Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:54:34.691Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:54:35.273Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:54:38.942Z] [SUCCESS] Login berhasil
+[2026-03-02T03:54:38.947Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T03:54:41.924Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T03:54:41.929Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T03:54:42.354Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T03:54:42.737Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T03:54:43.181Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T03:54:43.573Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T03:54:43.579Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T03:54:43.581Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T03:54:43.715Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T03:54:44.012Z] [INFO] Belanja 7097 - Page 1: 2 rincian
+[2026-03-02T03:54:44.266Z] [INFO] Belanja 7123 - Page 1: 3 rincian
+[2026-03-02T03:54:44.589Z] [INFO] Belanja 7166 - Page 1: 1 rincian
+[2026-03-02T03:54:44.843Z] [INFO] Belanja 7180 - Page 1: 1 rincian
+[2026-03-02T03:54:45.070Z] [INFO] Belanja 11383 - Page 1: 1 rincian
+[2026-03-02T03:54:45.414Z] [INFO] Belanja 12113 - Page 1: 1 rincian
+[2026-03-02T03:54:45.677Z] [INFO] Belanja 16205 - Page 1: 2 rincian
+[2026-03-02T03:54:45.962Z] [INFO] Belanja 15810 - Page 1: 1 rincian
+[2026-03-02T03:54:46.219Z] [INFO] Belanja 15882 - Page 1: 2 rincian
+[2026-03-02T03:54:46.459Z] [INFO] Belanja 16016 - Page 1: 4 rincian
+[2026-03-02T03:54:46.702Z] [INFO] Belanja 13514 - Page 1: 2 rincian
+[2026-03-02T03:54:46.969Z] [INFO] Belanja 13710 - Page 1: 1 rincian
+[2026-03-02T03:54:47.289Z] [INFO] Belanja 13601 - Page 1: 3 rincian
+[2026-03-02T03:54:47.546Z] [INFO] Belanja 7936 - Page 1: 4 rincian
+[2026-03-02T03:54:47.850Z] [INFO] Belanja 14298 - Page 1: 2 rincian
+[2026-03-02T03:54:48.300Z] [INFO] Belanja 12654 - Page 1: 1 rincian
+[2026-03-02T03:54:48.600Z] [INFO] Belanja 14325 - Page 1: 3 rincian
+[2026-03-02T03:54:48.896Z] [INFO] Belanja 7946 - Page 1: 4 rincian
+[2026-03-02T03:54:49.166Z] [INFO] Belanja 16428 - Page 1: 2 rincian
+[2026-03-02T03:54:49.528Z] [INFO] Belanja 13370 - Page 1: 2 rincian
+[2026-03-02T03:54:49.814Z] [INFO] Belanja 14851 - Page 1: 3 rincian
+[2026-03-02T03:54:50.134Z] [INFO] Belanja 15101 - Page 1: 3 rincian
+[2026-03-02T03:54:50.466Z] [INFO] Belanja 14335 - Page 1: 4 rincian
+[2026-03-02T03:54:50.717Z] [INFO] Belanja 7952 - Page 1: 4 rincian
+[2026-03-02T03:54:50.957Z] [INFO] Belanja 14419 - Page 1: 2 rincian
+[2026-03-02T03:54:51.216Z] [INFO] Belanja 15207 - Page 1: 1 rincian
+[2026-03-02T03:54:51.503Z] [INFO] Belanja 14426 - Page 1: 4 rincian
+[2026-03-02T03:54:51.759Z] [INFO] Belanja 7958 - Page 1: 4 rincian
+[2026-03-02T03:54:52.080Z] [INFO] Belanja 14427 - Page 1: 2 rincian
+[2026-03-02T03:54:52.310Z] [INFO] Belanja 13266 - Page 1: 1 rincian
+[2026-03-02T03:54:52.565Z] [INFO] Belanja 7963 - Page 1: 3 rincian
+[2026-03-02T03:54:52.836Z] [INFO] Belanja 15343 - Page 1: 1 rincian
+[2026-03-02T03:54:53.151Z] [INFO] Belanja 15311 - Page 1: 1 rincian
+[2026-03-02T03:54:53.727Z] [INFO] Belanja 15362 - Page 1: 1 rincian
+[2026-03-02T03:54:54.029Z] [INFO] Belanja 7971 - Page 1: 3 rincian
+[2026-03-02T03:54:54.315Z] [INFO] Belanja 14428 - Page 1: 2 rincian
+[2026-03-02T03:54:54.440Z] [SUCCESS] Total rincian terkumpul: 82
+[2026-03-02T03:54:54.445Z] [INFO] 📝 Menyimpan ke CSV
+[2026-03-02T03:54:54.450Z] [SUCCESS] CSV berhasil dibuat: perencanaan_belanja_2027.csv
+[2026-03-02T03:54:54.716Z] [INFO] 🏁 Automation selesai
+[2026-03-02T03:55:58.449Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:55:58.976Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:56:03.073Z] [SUCCESS] Login berhasil
+[2026-03-02T03:56:03.078Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T03:56:07.415Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T03:56:07.421Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T03:56:08.483Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T03:56:08.872Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T03:57:03.588Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T03:57:04.124Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T03:57:08.235Z] [SUCCESS] Login berhasil
+[2026-03-02T03:57:08.239Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T03:57:11.533Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T03:57:11.537Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T03:57:12.030Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T03:57:12.394Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T03:57:12.930Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T03:57:13.258Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T03:57:13.266Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T03:57:13.267Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T03:57:13.407Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T03:57:13.663Z] [INFO] Belanja 7097 - Page 1: 2 rincian
+[2026-03-02T03:57:13.919Z] [INFO] Belanja 7123 - Page 1: 3 rincian
+[2026-03-02T03:57:14.172Z] [INFO] Belanja 7166 - Page 1: 1 rincian
+[2026-03-02T03:57:14.419Z] [INFO] Belanja 7180 - Page 1: 1 rincian
+[2026-03-02T03:57:14.904Z] [INFO] Belanja 11383 - Page 1: 1 rincian
+[2026-03-02T03:57:15.170Z] [INFO] Belanja 12113 - Page 1: 1 rincian
+[2026-03-02T03:57:15.401Z] [INFO] Belanja 16205 - Page 1: 2 rincian
+[2026-03-02T03:57:15.644Z] [INFO] Belanja 15810 - Page 1: 1 rincian
+[2026-03-02T03:57:15.892Z] [INFO] Belanja 15882 - Page 1: 2 rincian
+[2026-03-02T03:57:16.150Z] [INFO] Belanja 16016 - Page 1: 4 rincian
+[2026-03-02T03:57:16.439Z] [INFO] Belanja 13514 - Page 1: 2 rincian
+[2026-03-02T03:57:16.930Z] [INFO] Belanja 13710 - Page 1: 1 rincian
+[2026-03-02T03:57:17.202Z] [INFO] Belanja 13601 - Page 1: 3 rincian
+[2026-03-02T03:57:17.524Z] [INFO] Belanja 7936 - Page 1: 4 rincian
+[2026-03-02T03:57:17.764Z] [INFO] Belanja 14298 - Page 1: 2 rincian
+[2026-03-02T03:57:18.011Z] [INFO] Belanja 12654 - Page 1: 1 rincian
+[2026-03-02T03:57:18.263Z] [INFO] Belanja 14325 - Page 1: 3 rincian
+[2026-03-02T03:57:18.765Z] [INFO] Belanja 7946 - Page 1: 4 rincian
+[2026-03-02T03:57:19.483Z] [INFO] Belanja 16428 - Page 1: 2 rincian
+[2026-03-02T03:57:19.755Z] [INFO] Belanja 13370 - Page 1: 2 rincian
+[2026-03-02T03:57:20.140Z] [INFO] Belanja 14851 - Page 1: 3 rincian
+[2026-03-02T03:57:20.401Z] [INFO] Belanja 15101 - Page 1: 3 rincian
+[2026-03-02T03:57:20.903Z] [INFO] Belanja 14335 - Page 1: 4 rincian
+[2026-03-02T03:57:21.151Z] [INFO] Belanja 7952 - Page 1: 4 rincian
+[2026-03-02T03:57:21.735Z] [INFO] Belanja 14419 - Page 1: 2 rincian
+[2026-03-02T03:57:22.136Z] [INFO] Belanja 15207 - Page 1: 1 rincian
+[2026-03-02T03:57:22.398Z] [INFO] Belanja 14426 - Page 1: 4 rincian
+[2026-03-02T03:57:22.902Z] [INFO] Belanja 7958 - Page 1: 4 rincian
+[2026-03-02T03:57:23.184Z] [INFO] Belanja 14427 - Page 1: 2 rincian
+[2026-03-02T03:57:23.427Z] [INFO] Belanja 13266 - Page 1: 1 rincian
+[2026-03-02T03:57:23.684Z] [INFO] Belanja 7963 - Page 1: 3 rincian
+[2026-03-02T03:57:23.959Z] [INFO] Belanja 15343 - Page 1: 1 rincian
+[2026-03-02T03:57:24.201Z] [INFO] Belanja 15311 - Page 1: 1 rincian
+[2026-03-02T03:57:24.436Z] [INFO] Belanja 15362 - Page 1: 1 rincian
+[2026-03-02T03:57:24.916Z] [INFO] Belanja 7971 - Page 1: 3 rincian
+[2026-03-02T03:57:25.176Z] [INFO] Belanja 14428 - Page 1: 2 rincian
+[2026-03-02T03:57:25.337Z] [SUCCESS] Total rincian terkumpul: 82
+[2026-03-02T03:57:25.341Z] [INFO] 📝 Menyimpan ke CSV
+[2026-03-02T03:57:25.346Z] [SUCCESS] CSV berhasil dibuat: perencanaan_belanja_2027.csv
+[2026-03-02T03:57:25.601Z] [INFO] 🏁 Automation selesai
+[2026-03-02T04:03:47.694Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T04:03:48.315Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T04:03:51.944Z] [SUCCESS] Login berhasil
+[2026-03-02T04:03:51.950Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T04:03:54.695Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T04:03:54.699Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T04:03:55.206Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T04:03:55.574Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T04:03:55.965Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T04:03:56.341Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T04:03:56.349Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T04:03:56.354Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T04:03:56.514Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T04:03:56.899Z] [INFO] Belanja 7097 - Page 1: 2 rincian
+[2026-03-02T04:03:57.180Z] [INFO] Belanja 7123 - Page 1: 3 rincian
+[2026-03-02T04:03:57.454Z] [INFO] Belanja 7166 - Page 1: 1 rincian
+[2026-03-02T04:03:57.706Z] [INFO] Belanja 7180 - Page 1: 1 rincian
+[2026-03-02T04:03:57.987Z] [INFO] Belanja 11383 - Page 1: 1 rincian
+[2026-03-02T04:03:58.249Z] [INFO] Belanja 12113 - Page 1: 1 rincian
+[2026-03-02T04:04:12.355Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T04:04:12.909Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T04:04:16.275Z] [SUCCESS] Login berhasil
+[2026-03-02T04:04:16.279Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T04:04:19.078Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T04:04:19.083Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T04:04:19.509Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T04:04:19.870Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T04:04:20.217Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T04:04:20.823Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T04:04:20.828Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T04:04:20.829Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T04:04:21.073Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T04:04:21.412Z] [INFO] Belanja 7097 - Page 1: 2 rincian
+[2026-03-02T04:04:21.744Z] [INFO] Belanja 7123 - Page 1: 3 rincian
+[2026-03-02T04:04:22.077Z] [INFO] Belanja 7166 - Page 1: 1 rincian
+[2026-03-02T04:04:22.335Z] [INFO] Belanja 7180 - Page 1: 1 rincian
+[2026-03-02T04:05:03.331Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T04:05:03.895Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T04:05:09.723Z] [SUCCESS] Login berhasil
+[2026-03-02T04:05:09.727Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T04:05:12.565Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T04:05:12.569Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T04:05:13.250Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T04:05:13.662Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T04:05:14.013Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T04:05:14.343Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T04:05:14.348Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T04:05:14.349Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T04:05:14.552Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T04:06:14.174Z] [INFO] 🚀 Automation dimulai
+[2026-03-02T04:06:14.669Z] [INFO] 🔐 Membuka halaman login
+[2026-03-02T04:06:18.997Z] [SUCCESS] Login berhasil
+[2026-03-02T04:06:19.002Z] [INFO] 🍪 Mengambil cookie session
+[2026-03-02T04:06:22.118Z] [SUCCESS] Cookie session berhasil diambil
+[2026-03-02T04:06:22.122Z] [INFO] 📥 Mengambil data belanja list
+[2026-03-02T04:06:22.678Z] [INFO] Page 1: 10 data berhasil diambil
+[2026-03-02T04:06:23.055Z] [INFO] Page 2: 10 data berhasil diambil
+[2026-03-02T04:06:23.389Z] [INFO] Page 3: 10 data berhasil diambil
+[2026-03-02T04:06:23.752Z] [INFO] Page 4: 7 data berhasil diambil
+[2026-03-02T04:06:23.758Z] [SUCCESS] Total belanja terkumpul: 37
+[2026-03-02T04:06:23.759Z] [INFO] 📦 Mengambil rincian per belanja
+[2026-03-02T04:06:23.904Z] [INFO] Belanja 6891 - Page 1: 1 rincian
+[2026-03-02T04:06:24.241Z] [INFO] Belanja 7097 - Page 1: 2 rincian
+[2026-03-02T04:06:24.823Z] [INFO] Belanja 7123 - Page 1: 3 rincian
+[2026-03-02T04:06:25.126Z] [INFO] Belanja 7166 - Page 1: 1 rincian
+[2026-03-02T04:06:25.387Z] [INFO] Belanja 7180 - Page 1: 1 rincian
+[2026-03-02T04:06:25.640Z] [INFO] Belanja 11383 - Page 1: 1 rincian
+[2026-03-02T04:06:25.905Z] [INFO] Belanja 12113 - Page 1: 1 rincian
+[2026-03-02T04:06:26.163Z] [INFO] Belanja 16205 - Page 1: 2 rincian
+[2026-03-02T04:06:26.461Z] [INFO] Belanja 15810 - Page 1: 1 rincian
+[2026-03-02T04:06:26.931Z] [INFO] Belanja 15882 - Page 1: 2 rincian
+[2026-03-02T04:06:27.178Z] [INFO] Belanja 16016 - Page 1: 4 rincian
+[2026-03-02T04:06:27.426Z] [INFO] Belanja 13514 - Page 1: 2 rincian
+[2026-03-02T04:06:27.816Z] [INFO] Belanja 13710 - Page 1: 1 rincian
+[2026-03-02T04:06:28.105Z] [INFO] Belanja 13601 - Page 1: 3 rincian
+[2026-03-02T04:06:28.363Z] [INFO] Belanja 7936 - Page 1: 4 rincian
+[2026-03-02T04:06:28.900Z] [INFO] Belanja 14298 - Page 1: 2 rincian
+[2026-03-02T04:06:29.296Z] [INFO] Belanja 12654 - Page 1: 1 rincian
+[2026-03-02T04:06:29.669Z] [INFO] Belanja 14325 - Page 1: 3 rincian
+[2026-03-02T04:06:30.042Z] [INFO] Belanja 7946 - Page 1: 4 rincian
+[2026-03-02T04:06:30.339Z] [INFO] Belanja 16428 - Page 1: 2 rincian
+[2026-03-02T04:06:30.705Z] [INFO] Belanja 13370 - Page 1: 2 rincian
+[2026-03-02T04:06:31.000Z] [INFO] Belanja 14851 - Page 1: 3 rincian
+[2026-03-02T04:06:31.282Z] [INFO] Belanja 15101 - Page 1: 3 rincian
+[2026-03-02T04:06:31.536Z] [INFO] Belanja 14335 - Page 1: 4 rincian
+[2026-03-02T04:06:31.794Z] [INFO] Belanja 7952 - Page 1: 4 rincian
+[2026-03-02T04:06:32.038Z] [INFO] Belanja 14419 - Page 1: 2 rincian
+[2026-03-02T04:06:32.647Z] [INFO] Belanja 15207 - Page 1: 1 rincian
+[2026-03-02T04:06:33.152Z] [INFO] Belanja 14426 - Page 1: 4 rincian
+[2026-03-02T04:06:33.430Z] [INFO] Belanja 7958 - Page 1: 4 rincian
+[2026-03-02T04:06:33.715Z] [INFO] Belanja 14427 - Page 1: 2 rincian
+[2026-03-02T04:06:33.992Z] [INFO] Belanja 13266 - Page 1: 1 rincian
+[2026-03-02T04:06:34.292Z] [INFO] Belanja 7963 - Page 1: 3 rincian
+[2026-03-02T04:06:34.861Z] [INFO] Belanja 15343 - Page 1: 1 rincian
+[2026-03-02T04:06:35.252Z] [INFO] Belanja 15311 - Page 1: 1 rincian
+[2026-03-02T04:06:35.513Z] [INFO] Belanja 15362 - Page 1: 1 rincian
+[2026-03-02T04:06:35.761Z] [INFO] Belanja 7971 - Page 1: 3 rincian
+[2026-03-02T04:06:36.010Z] [INFO] Belanja 14428 - Page 1: 2 rincian
+[2026-03-02T04:06:36.171Z] [SUCCESS] Total rincian terkumpul: 82
+[2026-03-02T04:06:36.175Z] [INFO] 📝 Menyimpan ke CSV
+[2026-03-02T04:06:36.179Z] [SUCCESS] CSV berhasil dibuat: perencanaan_belanja_2027.csv
+[2026-03-02T04:06:36.422Z] [INFO] 🏁 Automation selesai
